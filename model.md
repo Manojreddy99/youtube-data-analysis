@@ -1,0 +1,1 @@
+Import dims and fact into Power BI and build visuals as per README.
